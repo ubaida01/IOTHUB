@@ -308,3 +308,5 @@ test_plan:
 agent_communication:
   - agent: "testing"
     message: "Comprehensive backend API testing completed successfully. All 8 core API endpoints are working properly with 100% test success rate. IoT e-commerce platform backend is fully functional with correct Bangladesh pricing, proper cart management, and working SSLCommerz demo payment integration."
+  - agent: "testing"
+    message: "Starting comprehensive frontend testing of IoT e-commerce website. Will test complete user journey from homepage navigation to payment completion, including responsive design and UI/UX elements."
