@@ -74,7 +74,7 @@ class IoTBackendTester:
                     if not arduino_found:
                         self.log_test("Products API - Arduino Uno Availability", False, "Arduino Uno not found in products")
                     if not esp32_found:
-                        self.log_test("Products API - ESP32 Availability", False, "ESP32 not found in products")
+                        self.log_test("Products API - ESP32 Availability", False, "ESP32 Development Board not found in products")
                     
                     self.log_test("Products API - Basic Functionality", True, 
                                 f"Retrieved {len(products)} products successfully")
