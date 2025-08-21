@@ -294,7 +294,13 @@ metadata:
 
 test_plan:
   current_focus:
-    - "All backend API endpoints tested and verified"
+    - "Homepage & Navigation"
+    - "Shop Page Functionality"
+    - "Product Detail & Cart Management"
+    - "Checkout & Payment Flow"
+    - "Additional Pages (About & Contact)"
+    - "Responsive Design & Mobile"
+    - "UI/UX Elements & Theme"
   stuck_tasks: []
   test_all: true
   test_priority: "high_first"
