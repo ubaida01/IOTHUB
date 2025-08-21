@@ -62,14 +62,14 @@ class IoTBackendTester:
                                 self.log_test("Products API - Arduino Uno Pricing", False, 
                                             f"Arduino Uno price mismatch: expected ৳5120, got ৳{product.get('price')}")
                         
-                        if "ESP32" in product.get('name', ''):
+                        if "ESP32 Development Board" in product.get('name', ''):
                             esp32_found = True
                             if product.get('price') == 900.0:
                                 self.log_test("Products API - ESP32 Pricing", True, 
-                                            f"ESP32 correctly priced at ৳{product['price']}")
+                                            f"ESP32 Development Board correctly priced at ৳{product['price']}")
                             else:
                                 self.log_test("Products API - ESP32 Pricing", False, 
-                                            f"ESP32 price mismatch: expected ৳900, got ৳{product.get('price')}")
+                                            f"ESP32 Development Board price mismatch: expected ৳900, got ৳{product.get('price')}")
                     
                     if not arduino_found:
                         self.log_test("Products API - Arduino Uno Availability", False, "Arduino Uno not found in products")
